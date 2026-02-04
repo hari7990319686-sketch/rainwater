@@ -1,0 +1,26 @@
+body{
+    background-image:url(Gemini_Generated_Image_gkh3ihgkh3ihgkh3.png);
+    background-size:cover;
+    font-size: xx-large;
+    text-align: center;
+    color: mintcream;
+    background-color: aqua;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: cornflowerblue;
+    padding: 30px;
+}
+.center-content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    height: 80px;
+}
+header{
+    font-size:xx-large;
+    
+}
